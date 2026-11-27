@@ -1,15 +1,14 @@
 Package: BayesX
 Type: Package
 Title: R Utilities Accompanying the Software Package BayesX
-Version: 0.3-3
-Date: 2023-10-20
-Authors@R: c(person(given = "Nikolaus", family = "Umlauf", role = c("aut", "cre"),
-  email = "Nikolaus.Umlauf@uibk.ac.at", comment = c(ORCID = "0000-0003-2160-9803")),
-  person(given = "Thomas", family = "Kneib", role = "aut", email = "tkneib@uni-goettingen.de"),
-  person(given = "Nadja", family = "Klein", role = "aut", email = "nadja.klein@tu-dortmund.de"),
-  person(given = "Felix", family = "Heinzl", role = "ctb"),
+Version: 0.3-4
+Date: 2026-11-27
+Authors@R: c(person(given = "Nikolaus", family = "Umlauf", role = c("aut", "cre"), email = "Nikolaus.Umlauf@uibk.ac.at", comment = c(ORCID = "0000-0003-2160-9803")),
+  person(given = "Thomas", family = "Kneib", role = "aut", email = "tkneib@uni-goettingen.de", comment = c(ORCID = "0000-0003-3390-0972")),
+  person(given = "Nadja", family = "Klein", role = "aut", email = "nadja.klein@tu-dortmund.de", comment = c(ORCID = "0000-0002-5072-5347")),
+  person(given = "Felix", family = "Heinzl", role = "ctb", comment = c(ORCID = "0009-0001-8648-4397")),
   person(given = "Andreas", family = "Brezger", role = "ctb"),
-  person(given = "Daniel", family = "Sabanes Bove", role = "ctb"))
+  person(given = "Daniel", family = "Sabanes Bove", role = "ctb", comment = c(ORCID = "0000-0002-0176-9239")))
 Description: Functions for exploring and visualising estimation results
   obtained with BayesX, a free software for estimating structured additive
   regression models (<https://www.uni-goettingen.de/de/bayesx/550513.html>). In addition,
@@ -21,13 +20,17 @@ Suggests: spdep
 LazyLoad: yes
 License: GPL-2 | GPL-3
 NeedsCompilation: no
-Packaged: 2023-10-20 06:19:08 UTC; nik
-Author: Nikolaus Umlauf [aut, cre] (<https://orcid.org/0000-0003-2160-9803>),
-  Thomas Kneib [aut],
-  Nadja Klein [aut],
-  Felix Heinzl [ctb],
+URL: https://codeberg.org/nikum/BayesX/
+BugReports: https://codeberg.org/nikum/BayesX/issues
+Packaged: 2026-11-27 07:08:50 UTC; nik
+Author: Nikolaus Umlauf [aut, cre] (ORCID:
+    <https://orcid.org/0000-0003-2160-9803>),
+  Thomas Kneib [aut] (ORCID: <https://orcid.org/0000-0003-3390-0972>),
+  Nadja Klein [aut] (ORCID: <https://orcid.org/0000-0002-5072-5347>),
+  Felix Heinzl [ctb] (ORCID: <https://orcid.org/0009-0001-8648-4397>),
   Andreas Brezger [ctb],
-  Daniel Sabanes Bove [ctb]
+  Daniel Sabanes Bove [ctb] (ORCID:
+    <https://orcid.org/0000-0002-0176-9239>)
 Maintainer: Nikolaus Umlauf <Nikolaus.Umlauf@uibk.ac.at>
 Repository: CRAN
-Date/Publication: 2023-10-20 07:20:07 UTC
+Date/Publication: 2026-11-27 07:50:12 UTC
